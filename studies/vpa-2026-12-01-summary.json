@@ -1,0 +1,880 @@
+{
+  "schema": 1,
+  "suite": "prospective-ui-regressions",
+  "manifestSha256": "e7decf249eee58aada5b8182eb07028fe72dc116a3dbb609dda5370c382262ec",
+  "budget": 3,
+  "repeats": 2,
+  "cases": 8,
+  "verified": 8,
+  "cleanControls": 3,
+  "regressions": 5,
+  "methods": [
+    "fixed",
+    "bm25",
+    "keyboard"
+  ],
+  "byAdapter": {
+    "bootstrap-select": {
+      "cases": 2,
+      "verified": 2,
+      "cleanControls": 1,
+      "regressions": 1,
+      "totals": {
+        "fixed": {
+          "hits": 0,
+          "byTwo": 0,
+          "actions": 3,
+          "gestures": 4,
+          "setupGestures": 1
+        },
+        "bm25": {
+          "hits": 1,
+          "byTwo": 0,
+          "actions": 3,
+          "gestures": 6,
+          "setupGestures": 3
+        },
+        "keyboard": {
+          "hits": 0,
+          "byTwo": 0,
+          "actions": 3,
+          "gestures": 3,
+          "setupGestures": 2
+        }
+      },
+      "keyboardVsBm25": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 1
+      }
+    },
+    "tom-select": {
+      "cases": 1,
+      "verified": 1,
+      "cleanControls": 0,
+      "regressions": 1,
+      "totals": {
+        "fixed": {
+          "hits": 1,
+          "byTwo": 1,
+          "actions": 2,
+          "gestures": 2,
+          "setupGestures": 0
+        },
+        "bm25": {
+          "hits": 1,
+          "byTwo": 1,
+          "actions": 2,
+          "gestures": 2,
+          "setupGestures": 0
+        },
+        "keyboard": {
+          "hits": 1,
+          "byTwo": 1,
+          "actions": 2,
+          "gestures": 2,
+          "setupGestures": 0
+        }
+      },
+      "keyboardVsBm25": {
+        "wins": 0,
+        "ties": 1,
+        "losses": 0
+      }
+    },
+    "choices": {
+      "cases": 1,
+      "verified": 1,
+      "cleanControls": 0,
+      "regressions": 1,
+      "totals": {
+        "fixed": {
+          "hits": 1,
+          "byTwo": 0,
+          "actions": 3,
+          "gestures": 3,
+          "setupGestures": 1
+        },
+        "bm25": {
+          "hits": 0,
+          "byTwo": 0,
+          "actions": 3,
+          "gestures": 3,
+          "setupGestures": 1
+        },
+        "keyboard": {
+          "hits": 0,
+          "byTwo": 0,
+          "actions": 3,
+          "gestures": 3,
+          "setupGestures": 1
+        }
+      },
+      "keyboardVsBm25": {
+        "wins": 0,
+        "ties": 1,
+        "losses": 0
+      }
+    },
+    "nouislider": {
+      "cases": 2,
+      "verified": 2,
+      "cleanControls": 1,
+      "regressions": 1,
+      "totals": {
+        "fixed": {
+          "hits": 1,
+          "byTwo": 1,
+          "actions": 2,
+          "gestures": 2,
+          "setupGestures": 0
+        },
+        "bm25": {
+          "hits": 0,
+          "byTwo": 0,
+          "actions": 3,
+          "gestures": 3,
+          "setupGestures": 0
+        },
+        "keyboard": {
+          "hits": 0,
+          "byTwo": 0,
+          "actions": 3,
+          "gestures": 3,
+          "setupGestures": 0
+        }
+      },
+      "keyboardVsBm25": {
+        "wins": 0,
+        "ties": 1,
+        "losses": 0
+      }
+    },
+    "swiper": {
+      "cases": 2,
+      "verified": 2,
+      "cleanControls": 1,
+      "regressions": 1,
+      "totals": {
+        "fixed": {
+          "hits": 0,
+          "byTwo": 0,
+          "actions": 3,
+          "gestures": 3,
+          "setupGestures": 0
+        },
+        "bm25": {
+          "hits": 1,
+          "byTwo": 1,
+          "actions": 2,
+          "gestures": 2,
+          "setupGestures": 1
+        },
+        "keyboard": {
+          "hits": 1,
+          "byTwo": 1,
+          "actions": 2,
+          "gestures": 2,
+          "setupGestures": 1
+        }
+      },
+      "keyboardVsBm25": {
+        "wins": 0,
+        "ties": 1,
+        "losses": 0
+      }
+    }
+  },
+  "byCohort": {
+    "displacement": {
+      "cases": 1,
+      "verified": 1,
+      "cleanControls": 0,
+      "regressions": 1,
+      "totals": {
+        "fixed": {
+          "hits": 0,
+          "byTwo": 0,
+          "actions": 3,
+          "gestures": 4,
+          "setupGestures": 1
+        },
+        "bm25": {
+          "hits": 1,
+          "byTwo": 0,
+          "actions": 3,
+          "gestures": 6,
+          "setupGestures": 3
+        },
+        "keyboard": {
+          "hits": 0,
+          "byTwo": 0,
+          "actions": 3,
+          "gestures": 3,
+          "setupGestures": 2
+        }
+      },
+      "keyboardVsBm25": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 1
+      }
+    },
+    "prospective": {
+      "cases": 4,
+      "verified": 4,
+      "cleanControls": 0,
+      "regressions": 4,
+      "totals": {
+        "fixed": {
+          "hits": 3,
+          "byTwo": 2,
+          "actions": 10,
+          "gestures": 10,
+          "setupGestures": 1
+        },
+        "bm25": {
+          "hits": 2,
+          "byTwo": 2,
+          "actions": 10,
+          "gestures": 10,
+          "setupGestures": 2
+        },
+        "keyboard": {
+          "hits": 2,
+          "byTwo": 2,
+          "actions": 10,
+          "gestures": 10,
+          "setupGestures": 2
+        }
+      },
+      "keyboardVsBm25": {
+        "wins": 0,
+        "ties": 4,
+        "losses": 0
+      }
+    },
+    "clean-control": {
+      "cases": 3,
+      "verified": 3,
+      "cleanControls": 3,
+      "regressions": 0,
+      "totals": {
+        "fixed": {
+          "hits": 0,
+          "byTwo": 0,
+          "actions": 0,
+          "gestures": 0,
+          "setupGestures": 0
+        },
+        "bm25": {
+          "hits": 0,
+          "byTwo": 0,
+          "actions": 0,
+          "gestures": 0,
+          "setupGestures": 0
+        },
+        "keyboard": {
+          "hits": 0,
+          "byTwo": 0,
+          "actions": 0,
+          "gestures": 0,
+          "setupGestures": 0
+        }
+      },
+      "keyboardVsBm25": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "bootstrap-select-1172",
+      "adapter": "bootstrap-select",
+      "cohort": "displacement",
+      "source": "https://github.com/snapappointments/bootstrap-select/issues/1172",
+      "versions": {
+        "candidate": "1.7.7",
+        "reference": "1.8.0"
+      },
+      "targets": [
+        "lifecycle"
+      ],
+      "controlOf": null,
+      "status": "verified",
+      "displaced": "lifecycle",
+      "runs": [
+        {
+          "round": 1,
+          "report": "round-1/bootstrap-select-1172/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 4,
+              "setupGestures": 1
+            },
+            "bm25": {
+              "firstHit": 3,
+              "steps": 3,
+              "gestures": 6,
+              "setupGestures": 3
+            },
+            "keyboard": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "report": "round-2/bootstrap-select-1172/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 4,
+              "setupGestures": 1
+            },
+            "bm25": {
+              "firstHit": 3,
+              "steps": 3,
+              "gestures": 6,
+              "setupGestures": 3
+            },
+            "keyboard": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tom-select-1082",
+      "adapter": "tom-select",
+      "cohort": "prospective",
+      "source": "https://github.com/orchidjs/tom-select/issues/1082",
+      "versions": {
+        "candidate": "2.6.2",
+        "reference": "2.7.0"
+      },
+      "targets": [
+        "pointer"
+      ],
+      "controlOf": null,
+      "status": "verified",
+      "displaced": null,
+      "runs": [
+        {
+          "round": 1,
+          "report": "round-1/tom-select-1082/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": 2,
+              "steps": 2,
+              "gestures": 2,
+              "setupGestures": 0
+            },
+            "bm25": {
+              "firstHit": 2,
+              "steps": 2,
+              "gestures": 2,
+              "setupGestures": 0
+            },
+            "keyboard": {
+              "firstHit": 2,
+              "steps": 2,
+              "gestures": 2,
+              "setupGestures": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "report": "round-2/tom-select-1082/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": 2,
+              "steps": 2,
+              "gestures": 2,
+              "setupGestures": 0
+            },
+            "bm25": {
+              "firstHit": 2,
+              "steps": 2,
+              "gestures": 2,
+              "setupGestures": 0
+            },
+            "keyboard": {
+              "firstHit": 2,
+              "steps": 2,
+              "gestures": 2,
+              "setupGestures": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "choices-1419",
+      "adapter": "choices",
+      "cohort": "prospective",
+      "source": "https://github.com/Choices-js/Choices/issues/1419",
+      "versions": {
+        "candidate": "11.2.3",
+        "reference": "11.2.4"
+      },
+      "targets": [
+        "filter"
+      ],
+      "controlOf": null,
+      "status": "verified",
+      "displaced": null,
+      "runs": [
+        {
+          "round": 1,
+          "report": "round-1/choices-1419/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": 3,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 1
+            },
+            "bm25": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 1
+            },
+            "keyboard": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "report": "round-2/choices-1419/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": 3,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 1
+            },
+            "bm25": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 1
+            },
+            "keyboard": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nouislider-1106",
+      "adapter": "nouislider",
+      "cohort": "prospective",
+      "source": "https://github.com/leongersen/noUiSlider/issues/1106",
+      "versions": {
+        "candidate": "15.3.0",
+        "reference": "15.4.0"
+      },
+      "targets": [
+        "pointer"
+      ],
+      "controlOf": null,
+      "status": "verified",
+      "displaced": null,
+      "runs": [
+        {
+          "round": 1,
+          "report": "round-1/nouislider-1106/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": 2,
+              "steps": 2,
+              "gestures": 2,
+              "setupGestures": 0
+            },
+            "bm25": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 0
+            },
+            "keyboard": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "report": "round-2/nouislider-1106/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": 2,
+              "steps": 2,
+              "gestures": 2,
+              "setupGestures": 0
+            },
+            "bm25": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 0
+            },
+            "keyboard": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "swiper-8209",
+      "adapter": "swiper",
+      "cohort": "prospective",
+      "source": "https://github.com/nolimits4web/swiper/issues/8209",
+      "versions": {
+        "candidate": "14.0.7",
+        "reference": "14.1.0"
+      },
+      "targets": [
+        "keys"
+      ],
+      "controlOf": null,
+      "status": "verified",
+      "displaced": null,
+      "runs": [
+        {
+          "round": 1,
+          "report": "round-1/swiper-8209/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 0
+            },
+            "bm25": {
+              "firstHit": 2,
+              "steps": 2,
+              "gestures": 2,
+              "setupGestures": 1
+            },
+            "keyboard": {
+              "firstHit": 2,
+              "steps": 2,
+              "gestures": 2,
+              "setupGestures": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "report": "round-2/swiper-8209/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 0
+            },
+            "bm25": {
+              "firstHit": 2,
+              "steps": 2,
+              "gestures": 2,
+              "setupGestures": 1
+            },
+            "keyboard": {
+              "firstHit": 2,
+              "steps": 2,
+              "gestures": 2,
+              "setupGestures": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bootstrap-select-1172-control",
+      "adapter": "bootstrap-select",
+      "cohort": "clean-control",
+      "source": "https://github.com/snapappointments/bootstrap-select/issues/1172",
+      "versions": {
+        "candidate": "1.8.0",
+        "reference": "1.8.1"
+      },
+      "targets": [],
+      "controlOf": "bootstrap-select-1172",
+      "status": "verified",
+      "displaced": "lifecycle",
+      "runs": [
+        {
+          "round": 1,
+          "report": "round-1/bootstrap-select-1172-control/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 4,
+              "setupGestures": 1
+            },
+            "bm25": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 6,
+              "setupGestures": 3
+            },
+            "keyboard": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 2
+            }
+          }
+        },
+        {
+          "round": 2,
+          "report": "round-2/bootstrap-select-1172-control/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 4,
+              "setupGestures": 1
+            },
+            "bm25": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 6,
+              "setupGestures": 3
+            },
+            "keyboard": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nouislider-1106-control",
+      "adapter": "nouislider",
+      "cohort": "clean-control",
+      "source": "https://github.com/leongersen/noUiSlider/issues/1106",
+      "versions": {
+        "candidate": "15.4.0",
+        "reference": "15.5.0"
+      },
+      "targets": [],
+      "controlOf": "nouislider-1106",
+      "status": "verified",
+      "displaced": null,
+      "runs": [
+        {
+          "round": 1,
+          "report": "round-1/nouislider-1106-control/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 0
+            },
+            "bm25": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 0
+            },
+            "keyboard": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "report": "round-2/nouislider-1106-control/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 0
+            },
+            "bm25": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 0
+            },
+            "keyboard": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "swiper-8209-control",
+      "adapter": "swiper",
+      "cohort": "clean-control",
+      "source": "https://github.com/nolimits4web/swiper/issues/8209",
+      "versions": {
+        "candidate": "14.1.0",
+        "reference": "14.2.0"
+      },
+      "targets": [],
+      "controlOf": "swiper-8209",
+      "status": "verified",
+      "displaced": null,
+      "runs": [
+        {
+          "round": 1,
+          "report": "round-1/swiper-8209-control/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 0
+            },
+            "bm25": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 1
+            },
+            "keyboard": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 1
+            }
+          }
+        },
+        {
+          "round": 2,
+          "report": "round-2/swiper-8209-control/report.html",
+          "browser": {
+            "chrome": "158.0.8127.37",
+            "playwright": "1.62.1"
+          },
+          "policies": {
+            "fixed": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 0
+            },
+            "bm25": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 1
+            },
+            "keyboard": {
+              "firstHit": null,
+              "steps": 3,
+              "gestures": 3,
+              "setupGestures": 1
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
